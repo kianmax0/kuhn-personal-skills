@@ -1,0 +1,4 @@
+interface:
+  display_name: "Figure Craft"
+  short_description: "Design clear, restrained scientific figures and schematics"
+  default_prompt: "Use $figure-craft to design or refine this scientific figure, remove redundant words and encodings, and check the palette at the intended size."

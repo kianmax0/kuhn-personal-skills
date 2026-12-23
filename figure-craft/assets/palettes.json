@@ -1,0 +1,33 @@
+{
+  "gray": {
+    "name": "Graphite",
+    "ink": "#23272B", "muted": "#707478",
+    "a": "#65696D", "a_light": "#E3E5E6", "b": "#212529", "b_light": "#C2C7CA"
+  },
+  "ink-blue": {
+    "name": "Ink & blue",
+    "ink": "#263238", "muted": "#677D8C",
+    "a": "#526571", "a_light": "#E1E8EA", "b": "#296B95", "b_light": "#D0E6F3"
+  },
+  "blue-clay": {
+    "name": "Blue & terracotta",
+    "ink": "#303941", "muted": "#697984",
+    "a": "#39759B", "a_light": "#CEE2EF", "b": "#B85639", "b_light": "#F2D4C8"
+  },
+  "teal-ochre": {
+    "name": "Teal & ochre",
+    "ink": "#253635", "muted": "#647575",
+    "a": "#24726D", "a_light": "#C6E3DF", "b": "#A76A13", "b_light": "#F3DFB9"
+  },
+  "vermilion": {
+    "name": "Graphite & vermilion",
+    "ink": "#282828", "muted": "#737373",
+    "a": "#67696B", "a_light": "#E1E2E3", "b": "#C4412F", "b_light": "#F6D2CA"
+  },
+  "muted": {
+    "name": "Muted categories",
+    "ink": "#252D38", "muted": "#6D7380",
+    "a": "#486FA0", "a_light": "#D2DFEF", "b": "#855B86", "b_light": "#E8D9E9",
+    "categories": ["#486FA0", "#855B86", "#30816F", "#BB623E", "#8E771C"]
+  }
+}

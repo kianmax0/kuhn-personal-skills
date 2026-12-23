@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="760" height="208" viewBox="0 0 760 208">
+  <title>Feedback alignment and direct feedback alignment</title>
+  <desc>Both networks have two hidden layers and the same forward path. In FA the output error reaches the hidden layers successively. In DFA it projects from the output to each hidden layer directly. The arcs represent feedback at the level of layers, with fixed projection matrices omitted.</desc>
+  <defs>
+    <marker id="step" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0 1 L11 6 L0 11 L2 6Z" fill="#39759B" data-fc-fill="a"/>
+    </marker>
+    <marker id="return" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0 1 L11 6 L0 11 L2 6Z" fill="#B85639" data-fc-fill="b"/>
+    </marker>
+    <g id="forward">
+      <g stroke="#39759B" data-fc-stroke="a" stroke-width="2.4" fill="none" marker-end="url(#step)">
+        <path d="M86 117 H154"/>
+        <path d="M212 117 H280"/>
+      </g>
+      <g stroke="#39759B" data-fc-stroke="a" fill="#CEE2EF" data-fc-fill="a_light" stroke-width="2.2">
+        <circle cx="56" cy="117" r="24"/>
+        <circle cx="182" cy="117" r="24"/>
+        <circle cx="308" cy="117" r="24"/>
+      </g>
+      <g text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="26" fill="#303941" data-fc-fill="ink">
+        <text x="56" y="124">h<tspan font-size="16" dy="5" font-style="normal">1</tspan></text>
+        <text x="182" y="124">h<tspan font-size="16" dy="5" font-style="normal">2</tspan></text>
+        <text x="308" y="124">ŷ</text>
+        <text x="321" y="77" font-size="24" fill="#B85639" data-fc-fill="b">e</text>
+      </g>
+    </g>
+  </defs>
+  <g transform="translate(8 0)">
+    <use xlink:href="#forward"/>
+    <use xlink:href="#forward" x="380"/>
+    <g stroke="#B85639" data-fc-stroke="b" stroke-width="2.4" fill="none" marker-end="url(#return)">
+      <path d="M304 85 C275 41 214 41 191 84"/>
+      <path d="M173 85 C149 41 85 41 59 84"/>
+      <path d="M684 85 C655 41 594 41 566 84"/>
+      <path d="M684 85 C660 -11 474 -11 439 84"/>
+    </g>
+    <g text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="600" fill="#303941" data-fc-fill="ink">
+      <text x="182" y="184">FA</text>
+      <text x="562" y="184">DFA</text>
+    </g>
+  </g>
+</svg>

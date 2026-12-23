@@ -1,0 +1,4 @@
+interface:
+  display_name: "Full Throttle"
+  short_description: "用足已授权的远程算力，尽快跑完实验，默认不在本地 Mac 上跑"
+  default_prompt: "用 $full-throttle 按已确定的方案跑完实验，充分利用已授权的远程算力，默认不在本地 Mac 上跑。"
